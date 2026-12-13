@@ -3,7 +3,7 @@
 **Why do LLM annotators disagree, and can that disagreement be used to write a
 better annotation guideline?**
 
-Master's thesis · University of Konstanz · 2026 (in progress)
+Master's thesis · University of Konstanz · submitted November 2026
 
 ![Python 3.11](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-3-000000?logo=flask&logoColor=white)
@@ -143,8 +143,8 @@ Without Docker, use Python 3.11: `pip install -r requirements.txt`, then
 
 ## Status
 
-The thesis is in progress and due in autumn 2026. The system is complete; the
-experiments are running. This repository holds the **code**. The annotation
+The thesis was submitted in November 2026; the system and the experiments are
+complete. This repository holds the **code**. The annotation
 guidelines, the reference annotation (machine pre-annotated, human-adjudicated)
 and the experiment data belong to the thesis and will be published with it.
 
